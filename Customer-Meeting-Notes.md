@@ -1,35 +1,50 @@
 # Meeting - 27.02.2023
 
+### My space
+> * It will be with images.
+> * Everyone can create a space
+> * User who creates space becomes the Owner of the space.
+> * Users can apply to join spaces.
+> * Users who join the space become contributer.
+> * Owner can assign moderators (role) for space.
+> * Moderators can delete other users posts.
+> * A post can be related with more than one space.
 
-         My space will be enhanced with images
-		Everyone can create a space
-		User who creates space becomes the Owner of the space.
-		Users can apply to join spaces.
-		Owner can assign moderators (role).
-		Moderators can edit other users posts.
-		Users who join space become contributer.
-	
-	Find a solution avoid repetative same posts
-		Backend validation or frontend
-		
-	Annotation
-		Adding explanation about the context. (Interactive)
-		Personal or public?
-		
-	Recomendations
-		Users
-		Posts
-		Spaces
-		
-	Labels (like wiki)
-		Editoral (need to improve)
-		Semantic ??!!
-			How to do? What to do?
-		
-	Badges for good users
-		Owner and moderators can give badge to users who posts good posts.
-		Badge names/types ?
-			Quality posts?
-			Gold ?
-			Silver ?
-			Bronze ?
+### Annotation
+> * Adding explanation about the context.
+> * It is public and interactive.
+> * Both for images and for text.
+> * Users will add any info about the post.
+> * There are Wc3 standard, protocols for annotations. **Need Research!**
+
+### Labels/Tag
+> * Semantic
+> > * Explains what is this content.
+> > * Every user can create it.
+> > * (We can take code name of tags from wikidata to avoid synonyms)
+> * Planning
+> > * It is private.
+> > * Action related for the user. Such as #needtoimprove #readitlater #repostitlater
+> * Comment
+> > * They are adjective to the post like a comment.
+> > * It is public.
+> > * Examples: #controversial #racist #exciting #offensive #cool #lame #professional #dark #promising
+
+### Badge
+> * Look for social badge systems for ideas! **Need Research!**
+> * Customer let us free for the badge system.
+> * System may assign them.
+> * Some ideas: Good Poster, Good Commenter, Fast Responder, Abusive(after too much report)
+> * Another idea:
+> > * Let Owner and moderators assign badges. For instance Gold, Silver, Bronze.
+
+### Recommendations
+> * System will recommend users, posts, and spaces to the users.
+
+### Solution to avoid repetative links
+> * Via backend validation or frontend. **Decide!**
+
+### Report Button
+
+
+
