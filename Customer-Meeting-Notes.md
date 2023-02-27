@@ -1,4 +1,7 @@
-	My space will be enhanced with images
+# Meeting - 27.02.2023
+
+
+         My space will be enhanced with images
 		Everyone can create a space
 		User who creates space becomes the Owner of the space.
 		Users can apply to join spaces.
