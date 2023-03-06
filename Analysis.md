@@ -2,7 +2,7 @@
 
 ## Space Roles:
 
-### Owner : 
+### Owner 
 * Able to delete/add posts to the space
 * Able to assign/unassign moderator amoung 
 * Able to delete space
