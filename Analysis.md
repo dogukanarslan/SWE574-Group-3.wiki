@@ -2,21 +2,26 @@
 
 ## Space Roles
 
+Space maybe private or public. If a space is private, it will be invitation only. If its public, a user may join with intend.
+
 ### Owner 
 * Able to delete/add posts to the space
 * Able to assign/unassign moderator amoung 
 * Able to delete space
+* Able to accept/remove contributers 
 
 ### Moderator
 * Able to delete/add posts to the space
+* Able to accept/remove contributers 
+
 
 ### Contributer
 * Able to follow the related space
-* Able to follow related space
+* Able to add content
 
 # Badge
 
-Badge type will be depending on like, post, space, followers. Depending on the like count we will give away related badge and we will show this badge nearby user's name.
+Badge type will be based on space requirements such as follower, like etc. . Depending on the like count we will give away related badge and we will show this badge nearby user's name.
 
 First we are going to give away badges depending on the follower count
 * Bronze: 2
