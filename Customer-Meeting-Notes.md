@@ -7,6 +7,7 @@
 > * Users can apply to join spaces.
 > * Users who join the space become contributer.
 > * Owner can assign moderators (role) for space.
+> * Owner can set space setting like join only by invitation.
 > * Moderators can delete other users posts.
 > * A post can be related with more than one space.
 
