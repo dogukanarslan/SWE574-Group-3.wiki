@@ -14,4 +14,12 @@
 * Able to follow the related space
 * Able to follow related space
 
+# Badge
+
+Badge type will be depending on like, post, space, followers. Depending on the like count we will give away related badge and we will show this badge nearby user's name.
+
+First we are going to give away badges depending on the follower count
+* Bronze: 2
+* Silver: 3
+* Gold: 4 
 
