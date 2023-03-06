@@ -1,6 +1,6 @@
 # Space 
 
-## Space Roles:
+## Space Roles
 
 ### Owner 
 * Able to delete/add posts to the space
