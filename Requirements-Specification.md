@@ -1,6 +1,6 @@
 ## Space Page  
 1. Any user shall create new space.  
-2. When "Create Space" button is clicked, user shall provide space name, description and choose public or private space type.  
+2. When "Create Space" button is clicked, user shall provide name, description and choose public or private space type.  
 3. Public spaces shall be accessible via a search.  
 4. Public spaces shall be joinable by any user.  
 5. Private spaces shall be joinable by moderator invitation only.  
