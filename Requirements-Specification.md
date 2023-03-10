@@ -22,11 +22,11 @@
 21. A contributor shall be able to like / bookmark or comment on other posts on a space.
 
 ## Search Requirements
-22. When a user searches a keyword without any additional selection, the system shall search for all spaces and posts.
-23. The system shall separate search functionality by spaces, posts, or both.
-24. When a user searches a keyword, the system shall list related results in a card view.
-25. If search keywords include malicious scripts, the system shall prevent them from running on the server.
-26. While a search request is pending, the system shall show a loading spinner until the request is resolved or rejected.
-27. The system shall display the total count of search results.
-28. When a user clicks on a search results card, the system shall redirect the user to the detail page.
-29. The system shall search only posts or spaces that include selected labels.
+1. When a user searches a keyword without any additional selection, the system shall search for all spaces and posts.
+2. The system shall separate search functionality by spaces, posts, or both.
+3. When a user searches a keyword, the system shall list related results in a card view.
+4. If search keywords include malicious scripts, the system shall prevent them from running on the server.
+5. While a search request is pending, the system shall show a loading spinner until the request is resolved or rejected.
+6. The system shall display the total count of search results.
+7. When a user clicks on a search results card, the system shall redirect the user to the detail page.
+8. The system shall search only posts or spaces that include selected labels.
