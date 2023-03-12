@@ -47,7 +47,7 @@
 5. When user search a semantic tag in all tags, the system should show all possible meanings of the tag.
 6. When user search posts by a semantic tag, the system should show all posts that have all possible meanings of the semantic tag.
 
-##Functional Requirements
+## Functional Requirements
 
 1. The system shall allow to add comments as annotation.
 2. The system shall allow highlight selected parts of the post or post comment by user. The system shall enable to show when the comment as annotation is added, and by who.
@@ -58,6 +58,7 @@
 7. The system shall enable to be removed highlighted parts or comments by owner of annotations.
 8. The system shall enable to keep annotations.
 9. The system shall enable to display kept annotations in the post page.
-Non-Functional Requirements
 
-The system shall meet w3c web annotation standards.
+## Non-Functional Requirements
+
+1. The system shall meet w3c web annotation standards.
