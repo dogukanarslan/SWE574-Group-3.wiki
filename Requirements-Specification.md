@@ -58,7 +58,25 @@
 7. The system shall enable to be removed highlighted parts or comments by owner of annotations.
 8. The system shall enable to keep annotations.
 9. The system shall enable to display kept annotations in the post page.
+10. The system shall allow to share the annotation as well as the replies.
+11. The system shall allow to add some tags below the comment.
+12. The system shall show the date of the comments linked to annotation and display them from newest to oldest.
+13. The system shall show the username, who added the comment and replies under that.
+14. The system shall allow to share the comment linked to annotation as public or private options.
+15. When a user clicks on the highlighted text, the system shall display annotations dedicated to text.
+16. Where user wants to see all comments, the system shall allow to show all annotations with a filtering option.
 
 ## Non-Functional Requirements
 
 1. The system shall meet w3c web annotation standards.
+
+## Search Requirements
+
+1. When a user searches a keyword without any additional selection, the system shall search for all spaces and posts.
+2. The system shall separate search functionality by spaces, posts, or both.
+3. When a user searches a keyword, the system shall list related results in a card view.
+4. If search keywords include malicious scripts, the system shall prevent them from running on the server.
+5. While a search request is pending, the system shall show a loading spinner until the request is resolved or rejected.
+6. The system shall display the total count of search results.
+7. When a user clicks on a search results card, the system shall redirect the user to the detail page.
+8. The system shall search only posts or spaces that include selected labels.
