@@ -39,3 +39,10 @@
 5. The system shall give away badges with 3 level depending on the follower count: silver, gold, platinium
 6. If any user reports a profile with fake followers, the system will report this to the system admin.
 
+## Semantic Tag
+1. The system should get the words and their codes from Wikidata as semantic tag.
+2. When user create a post with a semantic tag, the system should show all possible meanings of the given keyword for semantic tag.
+3. When user select a meaning of the given keyword tag, the system should assign that semantic tag to the post.
+4. When a semantic tag is assigned a post, the system should save the semantic tag with the meaning of it and then assign to the post.
+5. When user search a semantic tag in all tags, the system should show all possible meanings of the tag.
+6. When user search posts by a semantic tag, the system should show all posts that have all possible meanings of the semantic tag.
