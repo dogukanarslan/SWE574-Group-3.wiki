@@ -30,3 +30,12 @@
 6. The system shall display the total count of search results.
 7. When a user clicks on a search results card, the system shall redirect the user to the detail page.
 8. The system shall search only posts or spaces that include selected labels.
+
+## Badge Requirements
+1. The system shall be able to assign badges automatically.
+2. While a user's total count of followers cross the limits, then the system shall give away related badge to the user.
+3. The system shall calculate user's follower count.
+4. When a username is displayed in any page, the system shall show related logo nearby.
+5. The system shall give away badges with 3 level depending on the follower count: silver, gold, platinium
+6. If any user reports a profile with fake followers, the system will report this to the system admin.
+
