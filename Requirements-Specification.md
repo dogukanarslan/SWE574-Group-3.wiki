@@ -50,18 +50,12 @@
 
 ## Recommendation Requirements
 
-1. The system should recommend spaces to users based on their previous activity such as the spaces they have joined, contributed to, or interacted with.
-
-2. The system should recommend spaces to users based on their interests and activity within the system.
-
-3. The system should recommend posts to users based on their interests, activity, and contributions within the system.
-
-4. The system should recommend similar posts to users based on the content of the posts they have viewed or contributed to.
-
+1. The system should recommend spaces to users based on their previous activity such as the spaces they have joined, contributed to, or interacted with, on the ?spaces page?
+2. The system should recommend posts to users based on their interests, activity, and contributions within the ?home feed?
+3. When a recommended post, space or another user shown to users by the system, there should be a mark on the recommended element that shows it is recommended.
 5. The system should provide explanations for the recommendations provided to users, including the factors used in the recommendation algorithm.
 
 6. The system should personalize recommendations to each user based on their interests and activity within the system.
-
 7. The recommendation system should be efficient and scalable to handle a large number of users, spaces, and posts.
 
 ## Annotation Requirements 
