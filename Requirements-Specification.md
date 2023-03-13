@@ -13,13 +13,14 @@
 12. Owner shall be able to assign moderator roles to contributors.  
 13. Owner shall be able to delete space.
 14. Owner shall be able to kick / ban any user from a space.  
-15. Owner shall be authorized to perform any operations available for moderators and contributors.  
+15. Owner shall be authorized to perform any operations available for moderators and contributors.
 16. Moderator shall be able to invite other users to a private space.  
-17. Moderator shall be able to delete other users' post.  
-18. Moderator shall be authorized to perform any operations available for contributors.  
-19. A contributor shall be able to post on a space.
-20. A contributor shall be able to view other posts on a space.
-21. A contributor shall be able to like / bookmark or comment on other posts on a space.
+17. Moderator shall be able to delete other users' post.
+18. Moderator shall be able to kick / ban any contributor user from a space. 
+19. Moderator shall be authorized to perform any operations available for contributors.  
+20. A contributor shall be able to post on a space.
+21. A contributor shall be able to view other posts on a space.
+22. A contributor shall be able to like / bookmark or comment on other posts on a space.
 
 ## Search Requirements
 1. When a user searches a keyword without any additional selection, the system shall search for all spaces and posts.
