@@ -24,7 +24,7 @@
 
 ## Search Requirements
 1. When a user searches a keyword without any additional selection, the system shall search for all spaces and posts.
-2. The system shall separate search functionality by spaces, posts, and users. **???? tag ????**
+2. The system shall separate search functionality by spaces, posts, tags, annotation and users.
 3. When a user searches a keyword, the system shall list related results in a card view.
 4. If search keywords include malicious scripts, the system shall prevent them from running on the server.
 5. While a search request is pending, the system shall show a loading spinner until the request is resolved or rejected.
@@ -54,7 +54,6 @@
 1. The system shall allow to add comments as annotation.
 2. The system shall allow highlight selected parts of the post or post comment by user.
 3. The system shall enable to show when the comment as annotation is added, and by who.
-3. The system shall enable display and comments by user. **??? Comment Feature for annotation????**
 4. The system shall enable to add comments as annotation which is linked to the highlighted parts of the post.
 5. The system shall allow adding comments as links and text as annotation.
 6. The system shall enable to show existing annotations.
