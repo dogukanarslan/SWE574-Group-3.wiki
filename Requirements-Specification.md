@@ -4,7 +4,7 @@
 3. Public spaces shall be accessible via a search.  
 4. Public spaces shall be joinable by any user.  
 5. Private spaces shall be joinable by moderator invitation only.  
-6. When a user clicks to join button, he / she shall become a contributor.  
+6. When a user clicks to join button, s/he shall become a contributor.  
 7. Spaces shall allow users to share posts.  
 8. Spaces shall allow user interaction via comments and likes.  
 9. A post on a space shall have title, description, link, platform and label.  
@@ -24,7 +24,7 @@
 
 ## Search Requirements
 1. When a user searches a keyword without any additional selection, the system shall search for all spaces and posts.
-2. The system shall separate search functionality by spaces, posts, or both.
+2. The system shall separate search functionality by spaces, posts, and users. **???? tag ????**
 3. When a user searches a keyword, the system shall list related results in a card view.
 4. If search keywords include malicious scripts, the system shall prevent them from running on the server.
 5. While a search request is pending, the system shall show a loading spinner until the request is resolved or rejected.
@@ -42,20 +42,11 @@
 
 ## Semantic Tag
 1. The system should get the words and their codes from Wikidata as semantic tag.
-2. When user create a post with a semantic tag, the system should show all possible meanings of the given keyword for semantic tag.
-3. When user select a meaning of the given keyword tag, the system should assign that semantic tag to the post.
+2. When user creates a post with a semantic tag, the system should show possible meanings of the given keyword for semantic tag.
+3. When user selects a meaning of the given keyword tag, the system should assign that semantic tag to the post.
 4. When a semantic tag is assigned a post, the system should save the semantic tag with the meaning of it and then assign to the post.
-5. When user search a semantic tag in all tags, the system should show all possible meanings of the tag.
-6. When user search posts by a semantic tag, the system should show all posts that have all possible meanings of the semantic tag.
-
-## Recommendation Requirements
-
-1. The system should recommend spaces to users based on their previous activity such as the spaces they have joined, contributed to, or interacted with, on the _?spaces page?_
-2. The system should recommend posts to users based on their interests, activity, and contributions within the _?home feed?_
-3. When a recommended post, space or another user shown to users by the system, there should be a mark on the recommended element that shows it is recommended.
-4. The system should provide explanations for the recommendations provided to users, including the factors used in the recommendation algorithm.
-5. The recommendation system should be efficient and scalable to handle a _large number of_ users, spaces, and posts.
-6. The system should recommend users to users based on their the users they follow and her/his followers such as the second degree followers and followed users they have.
+5. When users search a semantic tag in all tags, the system should show all possible meanings of the tag.
+6. When users search posts by a semantic tag, the system should show all posts that have possible meanings of the semantic tag.
 
 ## Annotation Requirements 
 * Functional Requirements
@@ -63,7 +54,7 @@
 1. The system shall allow to add comments as annotation.
 2. The system shall allow highlight selected parts of the post or post comment by user.
 3. The system shall enable to show when the comment as annotation is added, and by who.
-3. The system shall enable to be answered comments by user.
+3. The system shall enable display and comments by user. **??? Comment Feature for annotation????**
 4. The system shall enable to add comments as annotation which is linked to the highlighted parts of the post.
 5. The system shall allow adding comments as links and text as annotation.
 6. The system shall enable to show existing annotations.
@@ -71,14 +62,19 @@
 8. The system shall enable to keep annotations.
 9. The system shall enable to display kept annotations in the post page.
 10. The system shall allow to share the annotation as well as the replies.
-11. The system shall allow to add some tags below the comment.
-12. The system shall show the date of the comments linked to annotation and display them from newest to oldest.
-13. The system shall show the username, who added the comment and replies under that.
-14. The system shall allow to share the comment linked to annotation as public or private options.
-15. When a user clicks on the highlighted text, the system shall display annotations dedicated to text.
-16. Where user wants to see all comments, the system shall allow to show all annotations with a filtering option.
+11. The system shall show the date of the comments linked to annotation and display them from newest to oldest.
+12. When a user clicks on the highlighted text, the system shall display annotations dedicated to text.
+13. Where user wants to see all comments, the system shall allow to show all annotations with a filtering option.
 
 * Non-Functional Requirements
 
 1. The system shall meet w3c web annotation standards.
 
+
+## Recommendation Requirements
+
+1. The system should recommend spaces to users based on their previous activity such as the spaces they have joined, contributed to, or interacted.
+2. The system should recommend posts to users based on their interests, activity, and contributions.
+3. When a recommended post, space or another user shown to users by the system, there should be a mark on the recommended element that shows it is recommended.
+4. The recommendation system should be efficient and scalable to handle a _large number of_ users, spaces, and posts.
+5. The system should recommend users to users based on their the users they follow and her/his followers such as the second degree followers and followed users they have.
