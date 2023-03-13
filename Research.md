@@ -15,3 +15,6 @@ Diigo: a social bookmarking and annotation tool that allows users to highlight a
 ![image](https://user-images.githubusercontent.com/94179735/224758929-d2e61dea-4eeb-4d06-a899-d8fab3e9a544.png)
 
 https://en.wikipedia.org/wiki/Web_annotation
+
+
+Example: https://web.hypothes.is/blog/annotation-is-now-a-web-standard/
