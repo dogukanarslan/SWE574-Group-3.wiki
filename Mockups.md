@@ -17,5 +17,5 @@
 
 ## Badges
 ### Badge Look 
-![image](https://user-images.githubusercontent.com/37663269/223132068-2808f805-e468-40eb-92d8-74646d11a3eb.png)
+![image](https://user-images.githubusercontent.com/37663269/226213052-97cadd29-9e9e-4747-961c-dd558de09a49.png)
 
