@@ -2,7 +2,7 @@
 ### Semantic Tag View Mock Up
 ![Frame 4 (3)](https://user-images.githubusercontent.com/115426763/226189794-5b89be75-c1d1-4db3-a8ef-d5f524b8568c.png)
 ### Creating Semantic Tag Mock Up
-![Frame 5 (1)](https://user-images.githubusercontent.com/115426763/226189800-e749dd70-683e-444e-a321-4fe79f169b33.png)
+![Frame 5 (2)](https://user-images.githubusercontent.com/115426763/226189883-4360eb19-4ff0-4787-88c6-f175e724d0ca.png)
 
 ## Annotation
 ### Text
