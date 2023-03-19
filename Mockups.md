@@ -9,7 +9,7 @@
 ![AE489814-18B9-46A6-A439-3B13D4137E51](https://user-images.githubusercontent.com/115039188/226204620-28593aab-9ab3-4ac7-819b-efb22a6da34d.jpeg)
 
 ### Image
-![D97D8561-B996-4DFA-8793-62237D6D7639](https://user-images.githubusercontent.com/115039188/226204703-a9d70c46-a602-4f5d-a969-007d0c8e546b.jpeg)
+![53E0117A-1DCD-4EA0-8578-7E0C71287CAF](https://user-images.githubusercontent.com/115039188/226204805-e445c40f-b50d-4329-bed9-3262c75f15ae.jpeg)
 
 ## Enhancing of Space Page 
 ### Enhanced Space Mock Up
