@@ -6,9 +6,10 @@
 
 ## Annotation
 ### Text
-![D2609F85-8989-43D9-B16D-EB11270DC71E](https://user-images.githubusercontent.com/115039188/225533583-15bf675a-cd4b-4afd-a45c-3cb376ff051f.jpeg)
+![AE489814-18B9-46A6-A439-3B13D4137E51](https://user-images.githubusercontent.com/115039188/226204620-28593aab-9ab3-4ac7-819b-efb22a6da34d.jpeg)
+
 ### Image
-![EB7FC94B-E76F-4F1B-AD00-6CFE6123E543](https://user-images.githubusercontent.com/115039188/225533707-77645006-a08e-4659-ba64-ba745fe29108.jpeg)
+![D97D8561-B996-4DFA-8793-62237D6D7639](https://user-images.githubusercontent.com/115039188/226204703-a9d70c46-a602-4f5d-a969-007d0c8e546b.jpeg)
 
 ## Enhancing of Space Page 
 ### Enhanced Space Mock Up
