@@ -24,10 +24,10 @@
 
 ## Search Requirements
 1. The system shall have a search option for posts, spaces, and users.
-  1.1 The system shall list related results in by creation date.
-  1.2 The system shall list related results in ascending order.
+1.1 The system shall list related results in by creation date.
+1.2 The system shall list related results in ascending order.
 2. The system shall separate search functionality by spaces, posts, tags, annotation and users.
-  2.1 The system shall be able to search multiple options at a time.
+2.1 The system shall be able to search multiple options at a time.
 3. When a user searches a keyword without any additional selection, the system shall search for all spaces,posts and users.
 4. The system shall prevent malicious scripts to run on the server.
 5. The system shall show a loading spinner until the search request is resolved or rejected.
