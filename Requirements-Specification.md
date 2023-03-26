@@ -45,11 +45,11 @@
 
 ## Semantic Tag
 1. The system should get the words and their codes from Wikidata as semantic tag.
-2. When user creates a post with a semantic tag, the system should show possible meanings of the given keyword for semantic tag.
-3. When user selects a meaning of the given keyword tag, the system should assign that semantic tag to the post.
-4. When a semantic tag is assigned a post, the system should save the semantic tag with the meaning of it and then assign to the post.
-5. When users search a semantic tag in all tags, the system should show all possible meanings of the tag.
-6. When users search posts by a semantic tag, the system should show all posts that have possible meanings of the semantic tag.
+2. The user shall create a post with a semantic tag.
+3. The system should show possible meanings of the given keyword for semantic tag in searching tag screen.
+4. The user shall select a meaning of the given keyword tag in adding tag screen.
+5. The system should assign the selected meaning of the given keyword as semantic tag to the related post.
+6. The system should save the semantic tag with the meaning of it and then assign to the post.
 
 ## Annotation Requirements 
 * Functional Requirements
