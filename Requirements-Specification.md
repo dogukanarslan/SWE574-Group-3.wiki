@@ -42,7 +42,7 @@
 6. If any user reports a profile with fake followers, the system will report this to the system admin.
 
 ## Semantic Tag
-1. The system should get the words and their codes from Wikidata as semantic tag.
+1. The system should be integrated with the Wikidata to get words and their codes that could be a semantic tag in the project.
 2. The user shall create a post with a semantic tag.
 3. The system should show possible meanings of the given keyword for semantic tag in searching tag screen.
 4. The user shall select a meaning of the given keyword tag in adding tag screen.
