@@ -1,4 +1,4 @@
-# Basic glossary definiton based on our application
+Basic glossary definiton based on our application:
 
 * label : its the tags that we are using for our contents 
 * post : its the content that we are creating under our platform
