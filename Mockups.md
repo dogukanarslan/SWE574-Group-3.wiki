@@ -6,10 +6,10 @@
 
 ## Annotation
 ### Text
-![AE489814-18B9-46A6-A439-3B13D4137E51](https://user-images.githubusercontent.com/115039188/226204620-28593aab-9ab3-4ac7-819b-efb22a6da34d.jpeg)
+![1EE20F02-561A-42CD-8E0F-69A61DBDEACC](https://github.com/dogukanarslan/SWE574-Group-3/assets/115039188/3e883920-888e-4e3f-99c9-7681f7857f51)
 
 ### Image
-![53E0117A-1DCD-4EA0-8578-7E0C71287CAF](https://user-images.githubusercontent.com/115039188/226204805-e445c40f-b50d-4329-bed9-3262c75f15ae.jpeg)
+![D3831728-146E-44A2-A125-E7551849968B](https://github.com/dogukanarslan/SWE574-Group-3/assets/115039188/a0196ec9-e984-4961-bbba-1eeb323c72c3)
 
 ## Enhancing of Space Page 
 ### Enhanced Space Mock Up
