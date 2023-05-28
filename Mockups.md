@@ -6,7 +6,7 @@
 
 ## Annotation
 ### Text
-![1EE20F02-561A-42CD-8E0F-69A61DBDEACC](https://github.com/dogukanarslan/SWE574-Group-3/assets/115039188/3e883920-888e-4e3f-99c9-7681f7857f51)
+![0090DA86-7308-4E36-B636-E4147024BCD3_1_105_c](https://github.com/dogukanarslan/SWE574-Group-3/assets/115039188/90ad92ae-4d10-45a5-bee0-6a672e264aca)
 
 ### Image
 ![D3831728-146E-44A2-A125-E7551849968B](https://github.com/dogukanarslan/SWE574-Group-3/assets/115039188/a0196ec9-e984-4961-bbba-1eeb323c72c3)
