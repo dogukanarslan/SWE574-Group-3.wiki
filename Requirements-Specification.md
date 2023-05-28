@@ -61,7 +61,7 @@
 6. The system shall enable to delete  added text annotations by owner of the annotation on the post detail page.
 7. When a user clicks on the show image annotation button, the system shall display image annotations and their created times on the post detail page.
 8. When a user click to cancel button while adding annotation, the system shall cancel the process.
-9. When a user clicks to the hide text annotation button, the system shall hide text annotations and highleted parts of the post description.
+9. When a user clicks to the hide text annotation button, the system shall hide text annotations and highlighted parts of the post description.
 
 * Non-Functional Requirements
 
