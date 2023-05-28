@@ -53,24 +53,20 @@
 ## Annotation Requirements 
 * Functional Requirements
 
-1. The system shall allow to add comments as annotation.
-2. The system shall allow highlight selected parts of the post or post comment by user.
-3. The system shall enable to show when the comment as annotation is added, and by who.
-4. The system shall enable to add comments as annotation which is linked to the highlighted parts of the post.
-5. The system shall allow adding comments as links and text as annotation.
-6. The system shall enable to show existing annotations.
-7. The system shall enable to be removed highlighted parts or comments by owner of annotations.
-8. The system shall enable to keep annotations.
-9. The system shall enable to display kept annotations in the post page.
-10. The system shall allow to share the annotation as well as the replies.
-11. The system shall show the date of the comments linked to annotation and display them from newest to oldest.
-12. When a user clicks on the highlighted text, the system shall display annotations dedicated to text.
-13. Where user wants to see all comments, the system shall allow to show all annotations with a filtering option.
+1. The system shall allow to add text & image annotations on the post detail page by users.
+2. The system shall allow highlight selected parts of the post description on the post detail page and annotate to the highlighted part by user.
+3. The system shall allow add image annotations by user on the post detail page.
+4. When a user clicks on the show text annotation button, the system shall display highlighted parts of the post description on the post detail page.
+5. When a user clicks on highlighted text, the system shall display related text annotations on the post detail page.
+6. The system shall enable to delete  added text annotations by owner of the annotation on the post detail page.
+7. When a user clicks on the show image annotation button, the system shall display image annotations and their created times on the post detail page.
+8. When a user click to cancel button while adding annotation, the system shall cancel the process.
+9. When a user clicks to the hide text annotation button, the system shall hide text annotations and highleted parts of the post description.
 
 * Non-Functional Requirements
 
 1. The system shall meet w3c web annotation standards.
-
+2. The system shall save annotations to the annotation database.
 
 ## Recommendation Requirements
 
