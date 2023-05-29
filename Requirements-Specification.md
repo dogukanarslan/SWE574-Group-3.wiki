@@ -1,33 +1,31 @@
 ## Space Page  
-1. When a registered user clicks to "Create Space" button, user shall provide name, description and choose public or private space type.  
+1. When a registered user clicks to "Create Space" button, the user shall provide a name, and description and choose a public or private space type.  
 2. Public spaces shall be accessible via a search by all users providing a space name.  
 3. Public spaces shall be joinable by any user.  
 4. Private spaces shall be joinable by moderator invitation only.  
 5. When a user clicks to join button, s/he shall become a contributor.  
 6. Spaces shall allow users to share posts.  
 7. Spaces shall allow user interaction via comments and likes.  
-8. A post on a space shall have title, description, link, platform and label.  
+8. A post on a space shall have a title, description, link, platform, and label.  
 9. A user creating the space shall have owner authority for that space.
 10. Owner shall be able to assign moderator roles to contributors.  
 11. Owner shall be able to delete space.
-12. Owner shall be able to kick / ban any user from a space.  
-13. Owner shall be authorized to perform any operations available for moderators and contributors.
-14. Moderator shall be able to approve other users requests to join private spaces.  
-15. Moderator shall be able to delete other users' post.
-16. Moderator shall be able to kick / ban any contributor user from a space. 
-17. Moderator shall be authorized to perform any operations available for contributors.  
-18. A contributor shall be able to post on a space.
-19. A contributor shall be able to view other posts on a space.
-20. A contributor shall be able to like / bookmark or comment on other posts on a space.
-21. A contributer shall be able to send request to contribute a private space.  
+12. Owner shall be authorized to perform any operations available for moderators and contributors.
+13. Moderator shall be able to approve other users' requests to join private spaces.  
+14. Moderator shall be able to delete other users' posts.
+15. Moderator shall be authorized to perform any operations available for contributors.  
+16. A contributor shall be able to post on a space.
+17. A contributor shall be able to view other posts in a space.
+18. A contributor shall be able to like / bookmark or comment on other posts in a space.
+19. A contributor shall be able to send a request to contribute to a private space.  
 
 ## Search Requirements
 1. The system shall have a search option for posts, spaces, and users.
-2. The system shall list related results in by creation date.
+2. The system shall list related results by creation date.
 3. The system shall list related results in ascending order.
-4. The system shall separate search functionality by spaces, posts, tags, annotation and users.
+4. The system shall separate search functionality by spaces, posts, tags, annotation, and users.
 5. The system shall be able to search multiple options at a time.
-6. When a user searches a keyword without any additional selection, the system shall search for all spaces,posts and users.
+6. When a user searches a keyword without any additional selection, the system shall search for all spaces, posts, and users.
 7. The system shall prevent malicious scripts to run on the server.
 8. The system shall show a loading spinner until the search request is resolved or rejected.
 9. The system shall display the total count of search results.
