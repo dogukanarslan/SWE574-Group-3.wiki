@@ -6,18 +6,20 @@
 5. When a user clicks to join button, s/he shall become a contributor.  
 6. Spaces shall allow users to share posts.  
 7. Spaces shall allow user interaction via comments and likes.  
-8. A post on a space shall have a title, description, link, platform, and label.  
-9. A user creating the space shall have owner authority for that space.
-10. Owner shall be able to assign moderator roles to contributors.  
-11. Owner shall be able to delete space.
-12. Owner shall be authorized to perform any operations available for moderators and contributors.
-13. Moderator shall be able to approve other users' requests to join private spaces.  
-14. Moderator shall be able to delete other users' posts.
-15. Moderator shall be authorized to perform any operations available for contributors.  
-16. A contributor shall be able to post on a space.
-17. A contributor shall be able to view other posts in a space.
-18. A contributor shall be able to like / bookmark or comment on other posts in a space.
-19. A contributor shall be able to send a request to contribute to a private space.  
+8. A post on a space shall have a title, description, link, platform, and label. 
+
+## User Roles 
+1. A user creating the space shall have owner authority for that space.
+2. Owner shall be able to assign moderator roles to contributors.  
+3. Owner shall be able to delete space.
+4. Owner shall be authorized to perform any operations available for moderators and contributors.
+5. Moderator shall be able to approve other users' requests to join private spaces.  
+6. Moderator shall be able to delete other users' posts.
+7. Moderator shall be authorized to perform any operations available for contributors.  
+8. A contributor shall be able to post on a space.
+9. A contributor shall be able to view other posts in a space.
+10. A contributor shall be able to like / bookmark or comment on other posts in a space.
+11. A contributor shall be able to send a request to contribute to a private space.  
 
 ## Search Requirements
 1. The system shall have a search option for posts, spaces, and users.
@@ -41,12 +43,17 @@
 6. If any user reports a profile with fake followers, the system will report this to the system admin.
 
 ## Semantic Tag
-1. The system should be integrated with the Wikidata to get words and their codes that could be a semantic tag in the project.
-2. The user shall create a post with a semantic tag.
-3. The system should show possible meanings of the given keyword for semantic tag in searching tag screen.
-4. The user shall select a meaning of the given keyword tag in adding tag screen.
-5. The system should assign the selected meaning of the given keyword as semantic tag to the related post.
-6. The system should save the semantic tag with the meaning of it and then assign to the post.
+1. The user shall be able to create a post and associate it with multiple semantic tags.  
+2. When creating a post, the system shall provide an option to add a semantic tag to the post.  
+3. The system should integrate with Wikidata to retrieve words and codes respectively that can be used as semantic tags in the post.  
+4. The system shall provide a search functionality to retrieve possible meanings of a given keyword for a semantic tag.  
+5. The search results shall display the descriptions of the keyword retrieved from Wikidata.  
+6. The user shall be able to select a specific meaning for a semantic tag from the search results.  
+7. The system shall provide a user-friendly interface for selecting the desired meanings for the semantic tag.  
+8. The system shall save the semantic tag along with its description and query id in the database.  
+9. After selecting a meaning for a semantic tag, the system shall assign the selected meaning to the related post.  
+10. The association between the post and the semantic tag shall be stored in the system's database.  
+
 
 ## Annotation Requirements 
 * Functional Requirements
