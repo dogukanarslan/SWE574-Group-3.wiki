@@ -1,9 +1,8 @@
+# Explore (Recommendations)
+
 On the Explore page, you will see a list of recommended posts. Each post is accompanied by a score indicating its relevance to your interests.
 
-
-Figure 9.5.a - Demo display for recommended posts
-
-Understanding the Post Scores
+### Understanding the Post Scores
 
 A score assigned to each post is calculated based on several factors. The main source of this scoring mechanism is interactions and space  including:
 
