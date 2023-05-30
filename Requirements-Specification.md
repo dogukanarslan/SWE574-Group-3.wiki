@@ -2,7 +2,7 @@
 1. When a registered user clicks to "Create Space" button, the user shall provide a name, and description and choose a public or private space type.  
 2. Public spaces shall be accessible via a search by all users providing a space name.  
 3. Public spaces shall be joinable by any user.  
-4. Private spaces shall be joinable by moderator invitation only.  
+4. Private spaces shall be joinable by sending join requests only.
 5. When a user clicks to join button, s/he shall become a contributor.  
 6. Spaces shall allow users to share posts.  
 7. Spaces shall allow user interaction via comments and likes.  
