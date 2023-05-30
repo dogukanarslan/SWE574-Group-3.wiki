@@ -38,3 +38,50 @@ Current tag feature will be evaluated. We will try to get "semantic" meaning of 
 * When we try to catch its meaning, we will match it with its code and meaning via Wikidata
 
 
+
+# Explore
+
+## Scoring Mechanism for Explore Function
+
+Liked by Followings
+* For each person who liked the post, check if they are in the list of followings.
+* If the person is a following, increase the score more.
+
+
+Bookmarked by Followings
+
+* For each person who bookmarked the post, check if they are in the list of followings.
+* If the person is a following, increase the score more.
+
+
+Created by Followings
+* Check if the post owner is in the list of followings.
+* If the post owner is a following, increase the score.
+
+Recency
+*Calculate the number of days since the post was created.
+* If the post was created today, increase the score more.
+* If the post was created within the last 7 days, increase the score.
+* If the post was created within the last 30 days, increase the score much less.
+
+Comments by Followings
+
+* Check each comment on the post and see if the commenter is in the list of followings.
+* If the commenter is a following, increase the score by 16; otherwise, increase it by 8.
+
+Space Related
+* Check if the post title or description includes a space name owned, moderated, or subscribed by the user.
+* If a match is found, increase the score.
+
+Non-Semantic Labels
+* Check each non-semantic label of the post and see if it matches a space name subscribed by the user.
+* If a match is found, increase the score.
+
+Annotations
+* Add score for each annotation, regardless of the content, as it represents an interaction.
+
+Annotations Related to User's Space
+* Check each annotation on the post and see if the annotation body matches a space name subscribed by the user.
+* If a match is found, increase the score of recommendation.
+
+
